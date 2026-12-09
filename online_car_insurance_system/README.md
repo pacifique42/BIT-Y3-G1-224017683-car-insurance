@@ -23,6 +23,9 @@ A responsive PHP + MySQL web application based on the supplied project specifica
 
    Sign out and sign in again so the new role is loaded into the session.
 
+
+# DEMO VIDEO
+youtube: https://youtu.be/ADOtriv_-Uc
 ## Included features
 - User registration and sign-in with PHP `password_hash()` / `password_verify()`
 - Client self-registration with a client profile
